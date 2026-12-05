@@ -1,0 +1,10 @@
+{
+  "metrics/precision(B)": 0.9055251434220879,
+  "metrics/recall(B)": 0.7279874213836478,
+  "metrics/mAP50(B)": 0.7513558190769254,
+  "metrics/mAP50-95(B)": 0.6231217049453635,
+  "fitness": 0.6231217049453635,
+  "model": "yolov8n.pt",
+  "imgsz": 960,
+  "variant": "X-MAX"
+}
