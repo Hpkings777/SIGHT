@@ -41,9 +41,15 @@ class.** More data did not win — matching data did.
 
 ## Download the weights
 
-The ONNX weights live in this repo under [`weights/`](weights/) — download any
-model file directly (raw). Per-model training metrics sit next to each model
-as `*-metrics.json`.
+The ONNX weights live in this repo under [`weights/`](weights/), split into
+`.partNN` chunks (upload-size limits). Reassemble them with one command:
+
+```bash
+cd weights
+bash join_weights.sh   # concatenates the parts and md5-verifies every model
+```
+
+Per-model training metrics sit in the same folder as `*-metrics.json`.
 
 ## Usage
 
