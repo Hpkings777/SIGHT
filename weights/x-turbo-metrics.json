@@ -1,0 +1,10 @@
+{
+  "metrics/precision(B)": 0.7672470209058646,
+  "metrics/recall(B)": 0.7374213836477987,
+  "metrics/mAP50(B)": 0.7146444127508049,
+  "metrics/mAP50-95(B)": 0.5569260224638077,
+  "fitness": 0.5569260224638077,
+  "model": "yolov8n.pt",
+  "imgsz": 416,
+  "variant": "X-TURBO"
+}
